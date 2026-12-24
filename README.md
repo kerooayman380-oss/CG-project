@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TrafficSim — إشارة مرور + طريق + عربيات (C# / OpenTK 4.8.2)
 
 ## التشغيل
@@ -20,3 +21,7 @@ dotnet run
 
 ## الخوارزميات المستخدمة
 DDA (الخط الأوسط + أشعة الشمس) • Composite Bresenham (حواف الطريق، خطوط الوقوف، أسياخ العجلات، تعبئة الأشكال) • Midpoint Circle (العجلات، لمبات الإشارة) • Midpoint Ellipse (السحاب، ضل العربية)
+=======
+# CG-project
+This computer graphics project simulates vehicles moving along a street and how they interact with traffic signals.
+>>>>>>> bfc542128ba60ca47782c0e7258214b67ff64a71
